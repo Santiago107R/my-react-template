@@ -10,6 +10,16 @@
   </p>
 </div>
 
+## Utilizar template
+1. Cambiar el nombre del directorio a lo que deseen
+
+2. Eliminar la carpeta git dentro del directorio principal, porque así podrían subirlo a sus propios repositorios
+
+3. Instalar dependencias
+   ```
+   npm install
+   ```
+
 ## Como cree el template
 
 1. Genere todo con ```npm create vite```, luego pones nombre al proyecto y seleccionas React, Typescript + SWC 
